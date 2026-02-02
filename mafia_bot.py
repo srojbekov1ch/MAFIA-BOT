@@ -609,7 +609,7 @@ def main():
     print("🎲 Mafia O'yini Bot")
     print("="*60)
     
-    TOKEN = "8447895423:AAF_WHLkPL-lxZiskXQWtHf-IuLHQFxXVbg"
+    TOKEN = ""
     
 
     
